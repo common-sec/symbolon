@@ -1,7 +1,7 @@
 # Runs cargokit's key generator for tool/new_signing_key.sh (DART=docker), so a maintainer needs no
 # Dart install. The image is pinned by digest; Dependabot proposes updates.
 # Built with flutter/cargokit/build_tool as the context.
-FROM dart:3.13.6@sha256:bf07cd831c34d7cef047bcd50803fa38e3af59664a276440893ca9db77014ca0
+FROM dart:3.14.3@sha256:31b42c0bb0560957418577584c6f4d58f18dd418732a44e44e37b87799e67222
 
 WORKDIR /build_tool
 COPY . .
